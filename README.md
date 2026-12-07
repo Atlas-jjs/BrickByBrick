@@ -29,8 +29,8 @@ Before starting the bot, make sure these match on your PC:
 1. Install **Python 3.10+** for Windows from https://www.python.org/downloads/ (keep **tcl/tk** enabled and check **"Add python.exe to PATH"**).
 2. Download or clone this repository:
    ```powershell
-   git clone <YOUR_REPO_URL>
-   cd cocbot
+   git clone https://github.com/Atlas-jjs/BrickByBrick.git
+   cd BrickByBrick
    ```
 3. Double-click **`Start Bot.bat`**:
    - Automatically requests **Administrator** privileges.
