@@ -1,0 +1,17 @@
+# Python & Build Artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.exe
+
+# Runtime & Debug Files
+debug_log.txt
+debug_*.png
+config.json
+shots/
+
+# Media & Temporary Captures
+*.mp4
+*.jpg
+*.png
